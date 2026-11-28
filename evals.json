@@ -3,23 +3,6 @@
   "version": "1.0.0",
   "evals": [
     {
-<<<<<<< HEAD
-      "id": "mentions-telemetry",
-      "prompt": "Improve this skill based on telemetry.",
-      "assertions": [
-        {
-          "id": "has-telemetry",
-          "description": "Mentions telemetry",
-          "type": "output_contains",
-          "value": "telemetry",
-          "weight": 1
-        },
-        {
-          "id": "has-steps",
-          "description": "Contains numbered steps",
-          "type": "output_contains",
-          "value": "1.",
-=======
       "id": "setup-mode-complete-flow",
       "prompt": "I want to set up the reddit-to-pr skill for my project",
       "assertions": [
@@ -150,31 +133,32 @@
           "description": "Should store webhook in configuration",
           "type": "process",
           "value": "Saves slackWebhook to config.json",
->>>>>>> origin/main
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "mentions-telemetry",
+      "prompt": "Improve this skill based on telemetry.",
+      "assertions": [
+        {
+          "id": "has-telemetry",
+          "description": "Mentions telemetry",
+          "type": "output_contains",
+          "value": "telemetry",
+          "weight": 1
+        },
+        {
+          "id": "has-steps",
+          "description": "Contains numbered steps",
+          "type": "output_contains",
+          "value": "1.",
           "weight": 1
         }
       ]
     }
   ],
   "trigger_evals": {
-    "should_trigger": [
-<<<<<<< HEAD
-      "improve this skill",
-      "refine the instructions"
-    ],
-    "should_not_trigger": [
-      "book a flight",
-      "make dinner"
-=======
-      "check reddit for issues",
-      "reddit to pr",
-      "find user pain points on Reddit",
-      "scan Reddit for complaints about our product",
-      "ship fixes based on Reddit feedback",
-      "monitor subreddits for user issues",
-      "create PRs from Reddit complaints",
-      "automate fixing Reddit-reported bugs"
-    ],
     "should_not_trigger": [
       "how to cook pasta",
       "weather forecast for tomorrow",
@@ -183,8 +167,21 @@
       "write a poem about nature",
       "schedule a team meeting",
       "book a flight to Paris",
-      "recommend a good restaurant"
->>>>>>> origin/main
+      "recommend a good restaurant",
+      "book a flight",
+      "make dinner"
+    ],
+    "should_trigger": [
+      "check reddit for issues",
+      "reddit to pr",
+      "find user pain points on Reddit",
+      "scan Reddit for complaints about our product",
+      "ship fixes based on Reddit feedback",
+      "monitor subreddits for user issues",
+      "create PRs from Reddit complaints",
+      "automate fixing Reddit-reported bugs",
+      "improve this skill",
+      "refine the instructions"
     ]
   }
 }
